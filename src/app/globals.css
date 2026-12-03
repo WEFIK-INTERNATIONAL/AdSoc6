@@ -356,3 +356,172 @@ p.cap {
         font-size: 10rem;
     }
 }
+
+/* Registration Modal Dialog & Copy Button (Top-Layer + Scroll Containment) */
+dialog.registration-dialog {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--foreground);
+  max-width: min(680px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  width: 100%;
+  overflow-y: auto;
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.28s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.registration-dialog {
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+dialog.registration-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.registration-dialog[open]:where(:not([data-closing])) {
+  opacity: 1;
+}
+
+@starting-style {
+  dialog.registration-dialog[open]:where(:not([data-closing])) {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.registration-dialog[open]:where(:not([data-closing])) {
+    transform: translateY(0) scale(1);
+  }
+
+  @starting-style {
+    dialog.registration-dialog[open]:where(:not([data-closing])) {
+      transform: translateY(10px) scale(0.97);
+    }
+  }
+}
+
+dialog.registration-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(3, 5, 8, 0);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  transition-property: background-color, backdrop-filter, display, overlay;
+  transition-duration: 0.28s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.registration-dialog[open]:where(:not([data-closing]))::backdrop {
+  background-color: rgba(3, 5, 8, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+@starting-style {
+  dialog.registration-dialog[open]:where(:not([data-closing]))::backdrop {
+    background-color: rgba(3, 5, 8, 0);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.registration-dialog,
+  dialog.registration-dialog::backdrop {
+    transition-duration: 0.1s;
+  }
+}
+
+.registration-dialog-title {
+  font-family: var(--font-big-shoulders);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.registration-copy-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.registration-copy-btn {
+  min-inline-size: 24px;
+  min-block-size: 24px;
+}
+
+.registration-copy-btn .icon-check {
+  display: none;
+}
+
+.registration-copy-btn[data-copied] {
+  border-color: rgba(52, 211, 153, 0.45);
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #6ee7b7;
+}
+
+.registration-copy-btn[data-copied] .icon-copy {
+  display: none;
+}
+
+.registration-copy-btn[data-copied] .icon-check {
+  display: block;
+}
+
+.registration-copy-btn[data-failed] {
+  border-color: rgba(227, 30, 36, 0.55);
+  background-color: rgba(227, 30, 36, 0.15);
+  color: #fca5a5;
+}
+
+.registration-copy-tip {
+  position: absolute;
+  inset-block-end: calc(100% + 6px);
+  inset-inline-end: 0;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  background-color: #0f172a;
+  color: #6ee7b7;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  z-index: 20;
+}
+
+.registration-copy-btn[data-copied] + .registration-copy-tip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.registration-copy-btn[data-failed] + .registration-copy-tip {
+  opacity: 1;
+  transform: translateY(0);
+  color: #fca5a5;
+  border-color: rgba(227, 30, 36, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .registration-copy-tip {
+    transform: none;
+    transition: opacity 0.12s ease;
+  }
+}

@@ -1,6 +1,7 @@
 import { SITE_CONFIG } from '@/constants/site';
 import Link from 'next/link';
 import Image from 'next/image';
+import RegistrationModal from '@/components/ui/RegistrationModal';
 
 export default function Hero() {
   return (
@@ -79,12 +80,7 @@ export default function Hero() {
               </svg>
             </Link>
 
-            <Link
-              href="/cfp"
-              className="group flex justify-center items-center gap-3 px-8 py-4.5 rounded-xl border border-white/10 glass-dark text-slate-300 hover:text-white hover:border-primary/50 hover:bg-primary/5 transition-all duration-300 mono text-[11px] tracking-[3px]"
-            >
-              CALL FOR PAPERS
-            </Link>
+            <RegistrationModal />
           </div>
         </div>
 
