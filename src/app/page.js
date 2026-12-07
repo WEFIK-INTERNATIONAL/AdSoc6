@@ -46,7 +46,7 @@ export default function Home() {
               <div className="glass-dark rounded-[40px] p-8 lg:p-12 xl:p-16 border border-white/5 shadow-[0_20px_60px_rgba(0,0,0,0.5)] relative overflow-hidden group hover:border-white/10 transition-colors duration-700 flex flex-col justify-center lg:col-span-7">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/5 opacity-50 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
                 <p className="relative z-10 text-slate-200 font-body text-lg md:text-xl lg:text-2xl leading-relaxed lg:leading-[1.8] font-normal tracking-wide">
-                  <strong className="text-white font-semibold text-xl md:text-2xl lg:text-3xl block mb-6 leading-snug">International Conference on AI-Driven Smart Healthcare for Society 5.0 — ADSoc6.0</strong> 
+                  <strong className="text-white font-semibold text-xl md:text-2xl lg:text-3xl block mb-6 leading-snug">International Conference on AI-Driven Smart Healthcare for Society 6.0 — ADSoc6.0</strong> 
                   A prestigious technical conference organized by the Department of Computer Science and Engineering and Electrical Engineering of Guru Nanak Institute of Technology (GNIT) in collaboration with the IEEE Kolkata Section, focusing on <span className="text-primary font-medium">&quot;Artificial Intelligence in Smart Healthcare for a Human-Centric Society.&quot;</span>
                   <br /><br />
                   Scheduled in February 2026, the event will bring together leading researchers, clinicians, industry experts, research scholars, and academicians to discuss innovative solutions at the intersection of artificial intelligence and modern healthcare systems.
