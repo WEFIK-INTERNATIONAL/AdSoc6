@@ -1,5 +1,4 @@
 export const navLinks = [
-  { name: 'Home', href: '/' },
   { 
     name: 'About us', 
     href: '/about/adsoc',
@@ -20,5 +19,6 @@ export const navLinks = [
     ] 
   },
   { name: 'Call for papers', href: '/cfp' },
+  { name: 'Registration', href: '/registration' },
   { name: 'Contact us', href: '/contact' }
 ];
