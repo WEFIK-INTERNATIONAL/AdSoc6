@@ -85,14 +85,53 @@ export default function Hero() {
         </div>
 
         {/* Right Column: Refined Sponsor Recognition Block */}
-        <div className="flex flex-col items-center text-center gap-10 w-full px-6 py-6">
-          <div className="flex flex-col gap-1.5">
+        <div className="flex flex-col items-center text-center gap-8 md:gap-9 w-full px-6 py-6">
+          <div className="flex flex-col items-center gap-4">
             <p className="mono text-[9px] md:text-[10px] font-bold tracking-[4px] uppercase text-primary/80">
               Recognition
             </p>
-            <p className="text-white font-heading text-lg md:text-xl font-bold tracking-tight uppercase leading-none">
-              Technically Co-Sponsored By
-            </p>
+
+            {/* SCOPUS INDEXED Highlight Lockup */}
+            <div
+              className="relative inline-flex items-center gap-3 px-6 py-3 rounded-2xl border border-primary/30 glass-dark shadow-[0_0_35px_rgba(54,130,142,0.18)] overflow-hidden"
+              style={{
+                background:
+                  'linear-gradient(135deg, rgba(54,130,142,0.16) 0%, rgba(15,17,23,0.85) 55%, rgba(227,30,36,0.12) 100%)',
+              }}
+            >
+              <span
+                className="pointer-events-none absolute top-0 inset-x-0 h-[1px]"
+                style={{
+                  background:
+                    'linear-gradient(90deg, transparent, rgba(54,130,142,0.85), rgba(227,30,36,0.7), transparent)',
+                }}
+              />
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="text-primary shrink-0"
+                aria-hidden="true"
+              >
+                <path d="M12 2l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 16.8l-5.8 3.1 1.1-6.5L2.6 8.8l6.5-.9L12 2z" />
+              </svg>
+              <span className="font-heading font-black text-xl sm:text-2xl md:text-[1.75rem] tracking-[0.14em] uppercase leading-none text-white">
+                SCOPUS <span className="text-gradient-primary">INDEXED</span>
+              </span>
+            </div>
+
+            <div className="flex items-center gap-3 w-full max-w-xs mt-1">
+              <span className="h-px flex-1 bg-gradient-to-r from-transparent to-white/15" />
+              <span className="text-white font-heading text-base sm:text-lg md:text-xl font-bold tracking-[0.06em] uppercase leading-none">
+                Technically Co-Sponsored By
+              </span>
+              <span className="h-px flex-1 bg-gradient-to-l from-transparent to-white/15" />
+            </div>
           </div>
 
           <div className="relative w-full h-[60px] md:h-[80px] flex items-center justify-center">
