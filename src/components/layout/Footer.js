@@ -13,7 +13,7 @@ const CONTACT_INFO = [
   { label: 'adsoc6@gnit.ac.in', href: 'mailto:adsoc6@gnit.ac.in' },
   { label: 'GNIT, Sodepur, Kolkata', href: 'https://maps.google.com/?q=GNIT+Kolkata', external: true },
   { label: 'West Bengal — 700114', href: null },
-  { label: '+91 33 2553 5252', href: 'tel:+913325535252' },
+  { label: '+91 78903 66144', href: 'tel:+917890366144' },
 ];
 
 const PAGES = [
