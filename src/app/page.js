@@ -153,7 +153,7 @@ export default function Home() {
                     </div>
                     <div className="p-3 flex-1 bg-background/40">
                       <h4 className="font-heading text-sm md:text-base text-white mb-0.5">Contact Details</h4>
-                      <p className="text-[10px] md:text-xs text-slate-400 font-body leading-relaxed">+91 78903 66144<span className="mx-1 text-white/20">|</span> +91 78903 66144<br/>adsoc6@gnit.ac.in</p>
+                      <p className="text-[10px] md:text-xs text-slate-400 font-body leading-relaxed">+91 78903 66144<span className="mx-1 text-white/20">|</span><br/>adsoc6@gnit.ac.in</p>
                     </div>
                   </div>
                 </div>
