@@ -57,7 +57,7 @@ export default function ContactPage() {
                     </div>
                     <div className="p-6 md:p-8 flex-1 bg-background/40">
                       <h4 className="font-heading text-xl md:text-2xl text-white mb-2">Contact Details</h4>
-                      <p className="text-slate-400 font-body leading-relaxed">+91 9073322523 <span className="mx-2 text-white/20">|</span> +91 9073683911<br/>adsoc6@gnit.ac.in</p>
+                      <p className="text-slate-400 font-body leading-relaxed">+91 78903 66144 <span className="mx-2 text-white/20">|</span> +91 78903 66144<br/>adsoc6@gnit.ac.in</p>
                     </div>
                   </div>
                 </div>
