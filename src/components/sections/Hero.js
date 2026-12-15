@@ -61,9 +61,9 @@ export default function Hero() {
             </p>
 
             <h1 className="text-3xl text-white tracking-tight drop-shadow-2xl">
-              AI-Driven Smart <br className="hidden lg:block" />
+              2027 AI-Driven Smart <br className="hidden lg:block" />
               Healthcare
-              <span className="text-gradient-primary"> for Society 6.0</span>
+              <span className="text-gradient-primary"> for Society 6.0 (AI-Driven)</span>
             </h1>
           </div>
 
