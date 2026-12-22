@@ -28,7 +28,7 @@ const PAGES = [
 const IMPORTANT = [
   { label: 'Call for Papers',  href: '/cfp' },
   { label: 'Key Dates',        href: '/conference/dates' },
-  { label: 'Speakers',         href: '/speakers' },
+  { label: 'Speakers',         href: '/conference/speakers' },
 ];
 
 const SOCIALS = [

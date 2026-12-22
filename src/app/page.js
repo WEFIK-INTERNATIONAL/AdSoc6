@@ -163,7 +163,8 @@ export default function Home() {
               <div className="w-full h-full min-h-[200px] lg:min-h-[250px] relative rounded-xl lg:rounded-2xl overflow-hidden border border-white/10 shadow-[0_20px_60px_rgba(54,130,142,0.15)] group mt-6 lg:mt-0">
                 <div className="absolute inset-0 bg-primary/20 mix-blend-color pointer-events-none z-10 group-hover:opacity-0 transition-opacity duration-700"></div>
                 <div className="absolute inset-0 border-[2px] border-background z-20 pointer-events-none rounded-xl lg:rounded-2xl"></div>
-                <iframe 
+                <iframe
+                  title="Map of the conference venue"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4720.933391741164!2d88.3788995!3d22.6951326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89c6df041e831%3A0x6e3fc1531d1cb33!2sGuru+Nanak+Institute+of+Technology!5e0!3m2!1sen!2sin!4v1777140303267!5m2!1sen!2sin" 
                   className="absolute inset-0 w-full h-full grayscale-[50%] contrast-[1.2] invert-[90%] hue-rotate-[180deg]" 
                   style={{ border: 0 }} 

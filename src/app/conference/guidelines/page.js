@@ -274,13 +274,13 @@ export default function GuidelinesPage() {
             >
               <div className="space-y-8 max-w-4xl">
                 <p className="text-lg text-slate-400">Follow our detailed technical roadmap to complete your registration successfully.</p>
-                <a href="AdSoc6\public\ADSOC REGISTRATION ROADMAP.pdf" target='_blank' className="inline-flex items-center gap-6 px-10 py-6 bg-white/[0.03] border border-white/10 rounded-3xl hover:bg-white/5 transition-all group border-l-4 border-l-primary">
+                <a href="/ADSOC%20REGISTRATION%20ROADMAP.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-6 px-10 py-6 bg-white/[0.03] border border-white/10 rounded-3xl hover:bg-white/5 transition-all group border-l-4 border-l-primary">
                     <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary/20 transition-colors">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     </div>
                     <div>
                         <p className="font-big text-white text-xl tracking-wider uppercase mb-1">Registration Roadmap</p>
-                        <p className="text-xs text-slate-500 uppercase tracking-widest">Download technical PDF (2.4 MB)</p>
+                        <p className="text-xs text-slate-500 uppercase tracking-widest">Download PDF</p>
                     </div>
                 </a>
               </div>

@@ -22,7 +22,8 @@ export default function Venue() {
         <div className="grid lg:grid-cols-2 gap-8 mb-16">
           {/* Map Embed */}
           <div className="aspect-video lg:aspect-auto h-full min-h-[400px] rounded-3xl overflow-hidden glass border-white/5 relative">
-            <iframe 
+            <iframe
+                  title="Map of the conference venue"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.1477732298634!2d88.3908852758151!3d22.693635779405625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89c6d6d84f2c9%3A0x6d05f778393c593a!2sGuru%20Nanak%20Institute%20of%20Technology!5e0!3m2!1sen!2sin!4v1713330000000!5m2!1sen!2sin" 
               width="100%" 
               height="100%" 
